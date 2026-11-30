@@ -31,7 +31,7 @@ msgstr ""
 "Project-Id-Version: Wikipedia Library Card Platform - Website\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2026-11-20 14:14+0000\n"
-"PO-Revision-Date: 2026-11-23 12:06:45+0000\n"
+"PO-Revision-Date: 2026-11-30 12:07:11+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ar\n"
@@ -1817,9 +1817,9 @@ msgstr "آسفون؛ نحن لا نعرف ماذا نفعل مع ذلك."
 
 #. Translators: Shown on the website's 400 page, when a user sends a bad request. Don't translate path or Phabricator.
 #: TWLight/templates/400.html:20
-#, fuzzy, python-format
+#, python-format
 msgid "If you think we should know what to do with that, please email us about this error at <a class=\"twl-links\" href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> or report it to us on <a class=\"twl-links\" href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=The-Wikipedia-Library&title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">Phabricator</a>"
-msgstr "إذا كنت تعتقد أننا يجب أن نعرف ما يجب فعله بهذا الأمر، فتُرجَى مراسلتنا عبر البريد الإلكتروني حول هذا الخطأ على <a href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> أو الإبلاغ عنه على <a href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=Library-Card-Platform&title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">فبريكاتور</a>"
+msgstr "إذا كنت تعتقد أننا يجب أن نعرف ما يجب القيام به مع ذلك، يرجى إرسال رسالة إلكترونية لنا عن هذا الخطأ على <a class=\"twl-links\" href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> أو إبلاغنا عنه على Phabricator<a class=\"twl-links\" href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=The-Wikipedia-Library&amp;title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">المُخدّر</a>"
 
 #. Translators: Alt text for an image shown on the 400 error page.
 #. Translators: Alt text for an image shown on the 403 error page.
