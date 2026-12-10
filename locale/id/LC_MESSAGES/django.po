@@ -32,7 +32,7 @@ msgstr ""
 "Project-Id-Version: Wikipedia Library Card Platform - Website\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2026-11-20 14:14+0000\n"
-"PO-Revision-Date: 2026-11-23 12:06:46+0000\n"
+"PO-Revision-Date: 2026-12-10 12:07:10+0000\n"
 "Language: id\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -975,13 +975,13 @@ msgstr "Kode akses Perpustakaan Wikipedia Anda"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner; don't translate html tags either. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-html.html:5
-#, fuzzy, python-format
+#, python-format
 msgid "<p>Dear %(user)s,</p> <p>Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved.</p> <p>%(user_instructions)s</p> <p>You can view the collections you're authorized to access on your My Library page: %(link)s</p> <p>Cheers!</p> <p>The Wikipedia Library</p>"
-msgstr "<p>Halo %(user)s,</p> <p>Terima kasih telah memohon akses ke sumber daya %(partner)s melalui Perpustakaan Wikipedia. Kami merasa senang memberi tahu Anda bahwa permohonannya disetujui.</p> <p>%(user_instructions)s</p> <p>Anda dapat melihat koleksi yang telah diizinkan untuk diakses oleh Anda di Perpustakaan Saya: %(link)s</p> <p>Selamat!</p> <p>Perpustakaan Wikipedia</p>"
+msgstr "<p>Halo %(user)s,</p> <p>Terima kasih telah memohon akses ke sumber daya %(partner)s melalui Perpustakaan Wikipedia. Kami merasa senang memberi tahu bahwa permohonan Anda disetujui.</p> <p>%(user_instructions)s</p> <p>Anda dapat melihat koleksi yang telah diizinkan untuk Anda Akses di halaman Perpustakaan Saya: %(link)s</p> <p>Selamat!</p> <p>Perpustakaan Wikipedia</p>"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-text.html:3
-#, fuzzy, python-format
+#, python-format
 msgid "Dear %(user)s, Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved. %(user_instructions)s You can view the collections you're authorized to access on your My Library page: %(link)s Cheers! The Wikipedia Library"
 msgstr "Halo %(user)s, Terima kasih telah memohon akses ke sumber daya %(partner)s melalui Perpustakaan Wikipedia. Kami merasa senang memberi tahu Anda bahwa permohonannya disetujui. %(user_instructions)s Anda dapat melihat koleksi yang telah diizinkan untuk diakses oleh Anda di Perpustakaan Saya: %(link)s Selamat! Perpustakaan Wikipedia"
 
@@ -1121,13 +1121,13 @@ msgstr "Permohonan Perpustakaan Wikipedia Anda"
 #: TWLight/emails/templates/emails/survey_active_user-body-html.html:5
 #, python-format
 msgid "<p>Hi,</p> <p>We are currently running a survey to understand how editors use The Wikipedia Library. According to our records, you have logged in to The Wikipedia Library at least once, so we would love to hear from you!</p> <p><a href=\"%(link)s\">%(link)s</a></p> <p>We really appreciate your feedback - this survey will help us understand how The Wikipedia Library is currently being used, and where it could use improvement. Your responses will directly impact how the Wikimedia Foundation prioritises technical and partnership work for this project.</p> <p>The survey should take 5-10 minutes to complete.</p> <p>If you would like to opt-out of being contacted with future Wikipedia Library surveys, please let us know by emailing wikipedialibrary@wikimedia.org and we will remove you from any future mailing.</p> <p>Thanks,</p> <p>The Wikipedia Library team</p>"
-msgstr ""
+msgstr "<p>Hai,</p> <p>Kami saat ini sedang melakukan survei untuk memahami bagaimana para kontributor menggunakan Perpustakaan Wikipedia. Menurut catatan kami, Anda sudah masuk log ke Perpustakaan Wikipedia setidaknya sekali, jadi kami ingin tahu pendapat Anda!</p> <p><a href=\"%(link)s\">%(link)s</a></p> <p>Kami sungguh menghargai masukan Anda - survei ini akan membantu kami memahami bagaimana Perpustakaan Wikipedia saat ini digunakan, dan di bagian mana ia dapat ditingkatkan. Tanggapan Anda akan secara langsung berdampak ke bagaimana Wikimedia Foundation memprioritaskan kerja teknis dan kemitraan untuk proyek ini.</p> <p>Survei ini memerlukan 5-10 menit buat diselesaikan.</p> <p>Jika Anda ingin berhenti dihubungi untuk survei Perpustakaan Wikipedia di masa mendatang, beri tahu kami dengan mengirim surel ke wikipedialibrary@wikimedia.org dan kami akan menghapus Anda dari daftar penerima surel.</p> <p>Terima kasih,</p> <p>Tim Perpustakaan Wikipedia</p>"
 
 #. Translators: This email is sent to users when we invite them to respond to a survey. Don't translate Jinja variables in curly braces like link. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/survey_active_user-body-text.html:3
 #, python-format
 msgid "Hi, We are currently running a survey to understand how editors use The Wikipedia Library. According to our records, you have logged in to The Wikipedia Library at least once, so we would love to hear from you! %(link)s We really appreciate your feedback - this survey will help us understand how The Wikipedia Library is currently being used, and where it could use improvement. Your responses will directly impact how the Wikimedia Foundation prioritises technical and partnership work for this project. The survey should take 5-10 minutes to complete. If you would like to opt-out of being contacted with future Wikipedia Library surveys, please let us know by emailing wikipedialibrary@wikimedia.org and we will remove you from any future mailing. Thanks, The Wikipedia Library team"
-msgstr ""
+msgstr "Hai, kami saat ini sedang melakukan survei untuk memahami bagaimana kontributor menggunakan Perpustakaan Wikipedia. Menurut catatan kami, Anda telah masuk log ke Perpustakaan Wikipedia setidaknya sekali, jadi kami ingin mendengar pendapat Anda - %(link)s Kami sungguh menghargai masukan Anda - survei ini akan membantu kami memahami bagaimana Perpustakaan Wikipedia saat ini digunakan, dan di bagian mana ia dapat ditingkatkan. Tanggapan Anda akan langsung berdampak ke bagaimana Wikimedia Foundation memprioritaskan kerja teknis dan kemitraan untuk proyek ini. Jika Anda ingin berhenti dihubungi untuk survei Perpustakaan Wikipedia di masa mendatang, beri tahu kami dengan mengirim surel ke wikipedialibrary@wikimedia.org, dan kami akan menghapus daftar surel. Terima kasih, Tim Perpustakaan Wikipedia."
 
 #. Translators: This is the subject of an email sent to users when we invite them to respond to a survey. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #. Translators: email subject line

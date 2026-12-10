@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: Wikipedia Library Card Platform - Website\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2026-11-20 14:14+0000\n"
-"PO-Revision-Date: 2026-11-26 12:07:11+0000\n"
+"PO-Revision-Date: 2026-12-10 12:07:10+0000\n"
 "Language: ko\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1765,7 +1765,7 @@ msgstr "이 제휴사는 이제 신청할 수 있습니다"
 #. Translators: Shown to users when they successfully add a new partner suggestion.
 #: TWLight/resources/views.py:564
 msgid "Your suggestion has been added. Please note that we will primarily prioritise highly upvoted suggestions, and we cannot predict how long it will take to fulfill a suggestion."
-msgstr ""
+msgstr "당신의 제안이 추가되었습니다. 많은 추천을 받은 제안을 우선적으로 처리할 예정이며, 모든 제안이 반영되는 데 걸리는 시간은 예측할 수 없다는 점을 양해 부탁드립니다."
 
 #. Translators: Shown to coordinators when they successfully delete a partner suggestion
 #: TWLight/resources/views.py:589
@@ -2916,7 +2916,7 @@ msgstr "닫기"
 #. Translators: Shown in a popup when a user must agree to a partner's terms of use before accessing the partner's collection for the first time. The partner's name is filled in automatically.
 #: TWLight/users/templates/users/terms_agreement_modal.html:17
 msgid "To access <strong class=\"tou-partner-name\"></strong>, you must agree to its <a class=\"tou-link\" href=\"#\" target=\"_blank\" rel=\"noopener\">terms of use</a>. You will only be asked this once."
-msgstr ""
+msgstr "<strong class=\"tou-partner-name\"></strong>에 접근하려면 <a class=\"tou-link\" href=\"#\" target=\"_blank\" rel=\"noopener\">이용 약관</a>에 동의해야 합니다. 이 요청은 한 번만 표시됩니다."
 
 #. Translators: A button users click to agree to a partner's terms of use and continue to the partner's collection.
 #: TWLight/users/templates/users/terms_agreement_modal.html:33
