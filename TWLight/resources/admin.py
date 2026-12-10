@@ -1,9 +1,13 @@
+import csv
+
 from django.contrib import messages
 from django import forms
 from django.urls import path
 from django.contrib import admin
+from django.contrib.auth.models import User
 from django.core.exceptions import ObjectDoesNotExist
-from django.http import HttpResponseRedirect
+from django.db.models.functions import Coalesce
+from django.http import HttpResponse, HttpResponseRedirect
 from django.shortcuts import render
 
 from TWLight.users.groups import get_coordinators
@@ -236,14 +240,38 @@ class SuggestionAdmin(admin.ModelAdmin):
     list_display = ("suggested_company_name", "description", "id")
     exclude = ("upvoted_users",)
     readonly_fields = ("upvoters_list",)
+    actions = ["download_upvoters_csv"]
+
+    @staticmethod
+    def upvoter_rows(users):
+        # Upvoters without an Editor (staff accounts) fall back to their
+        # account username so they don't come out blank.
+        return (
+            users.annotate(wp_username=Coalesce("editor__wp_username", "username"))
+            .order_by("wp_username")
+            .values_list("wp_username", "email")
+        )
 
     def upvoters_list(self, obj):
-        users = obj.upvoted_users.all()
-        if not users.exists():
+        upvoters = self.upvoter_rows(obj.upvoted_users.all())
+        if not upvoters:
             return "No upvotes yet."
-        return "\n".join(f"{user.username} - {user.email}" for user in users)
+        return "\n".join(f"{wp_username} - {email}" for wp_username, email in upvoters)
 
     upvoters_list.short_description = "Upvoted Users"
+
+    def download_upvoters_csv(self, request, queryset):
+        upvoters = self.upvoter_rows(
+            User.objects.filter(suggestion__in=queryset).distinct()
+        )
+        response = HttpResponse(content_type="text/csv")
+        response["Content-Disposition"] = 'attachment; filename="upvoters.csv"'
+        writer = csv.writer(response)
+        writer.writerow(["wp_username", "email"])
+        writer.writerows(upvoters)
+        return response
+
+    download_upvoters_csv.short_description = "Download upvoters as CSV"
 
 
 admin.site.register(Suggestion, SuggestionAdmin)

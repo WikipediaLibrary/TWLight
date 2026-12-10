@@ -8,6 +8,7 @@ import random
 from unittest.mock import patch
 
 from django.conf import settings
+from django.contrib import admin
 from django.contrib.auth.models import AnonymousUser, User
 from django.core.exceptions import ValidationError, PermissionDenied
 from django.core.files.uploadedfile import SimpleUploadedFile
@@ -25,6 +26,7 @@ from TWLight.users.groups import get_coordinators, get_restricted
 from TWLight.users.helpers.authorizations import get_all_bundle_authorizations
 from TWLight.users.models import Authorization
 
+from .admin import SuggestionAdmin
 from .factories import PartnerFactory, SuggestionFactory
 from .helpers import get_partner_description_json_schema
 
@@ -1496,6 +1498,55 @@ class SuggestionMergeViewTests(TestCase):
 
         # upvotes should be combined
         self.assertEqual(merged_suggestion.upvoted_users.count(), 2)
+
+
+class SuggestionAdminTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        super().setUpTestData()
+        cls.alice = EditorFactory(wp_username="Alice")
+        cls.bob = EditorFactory(wp_username="Bob")
+        cls.bob.user.email = ""
+        cls.bob.user.save()
+        cls.carol = EditorFactory(wp_username="Carol")
+        cls.staff = UserFactory(username="staff")
+
+        cls.first = SuggestionFactory()
+        cls.second = SuggestionFactory()
+        cls.unselected = SuggestionFactory()
+        cls.first.upvoted_users.add(cls.alice.user, cls.bob.user, cls.staff)
+        cls.second.upvoted_users.add(cls.alice.user)
+        cls.unselected.upvoted_users.add(cls.carol.user)
+
+    def setUp(self):
+        # Not in setUpTestData: Django deepcopies those per test, and the
+        # admin site holds a module reference that can't be copied.
+        self.suggestion_admin = SuggestionAdmin(Suggestion, admin.site)
+
+    def test_upvoters_list_shows_wp_username(self):
+        self.assertEqual(
+            self.suggestion_admin.upvoters_list(self.second),
+            "Alice - {email}".format(email=self.alice.user.email),
+        )
+
+    def test_download_upvoters_csv(self):
+        response = self.suggestion_admin.download_upvoters_csv(
+            RequestFactory().get("/"),
+            Suggestion.objects.filter(pk__in=[self.first.pk, self.second.pk]),
+        )
+        rows = list(csv.reader(response.content.decode().splitlines()))
+        # Shared upvoters appear once, blank emails stay in, upvoters
+        # without an Editor fall back to their username, and upvoters of
+        # unselected suggestions are left out.
+        self.assertEqual(
+            rows,
+            [
+                ["wp_username", "email"],
+                ["Alice", self.alice.user.email],
+                ["Bob", ""],
+                ["staff", self.staff.email],
+            ],
+        )
 
 
 class PartnerFilesTest(TestCase):
