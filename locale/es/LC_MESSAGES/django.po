@@ -16,6 +16,7 @@
 # Author: Fewasser Traduce
 # Author: Fitoschido
 # Author: Ice bulldog
+# Author: ImMrCarZigzag
 # Author: Jackiezelaya
 # Author: Jakeukalane
 # Author: Johny Weissmuller Jr
@@ -39,7 +40,7 @@ msgstr ""
 "Project-Id-Version: Wikipedia Library Card Platform - Website\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2026-12-11 16:50+0000\n"
-"PO-Revision-Date: 2026-12-14 12:06:45+0000\n"
+"PO-Revision-Date: 2026-12-21 12:08:27+0000\n"
 "Language: es\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -983,13 +984,13 @@ msgstr "Tu código de acceso de la Wikipedia Library"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner; don't translate html tags either. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-html.html:5
-#, fuzzy, python-format
+#, python-format
 msgid "<p>Dear %(user)s,</p> <p>Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved.</p> <p>%(user_instructions)s</p> <p>You can view the collections you're authorized to access on your My Library page: %(link)s</p> <p>Cheers!</p> <p>The Wikipedia Library</p>"
 msgstr "<p>Estimado %(user)s,</p> <p> Gracias por solicitar acceso a %(partner)s a través de La Biblioteca de Wikipedia. Estamos contentos de informarte que tu solicitud ha sido aprobada. </p> <p>%(user_instructions)s</p> <p> Puedes ver las colecciones a los que estás autorizado para acceder en Mi Biblioteca: %(link)s</p>  <p>¡Saludos!</p> <p>La Biblioteca de Wikipedia</p>"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-text.html:3
-#, fuzzy, python-format
+#, python-format
 msgid "Dear %(user)s, Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved. %(user_instructions)s You can view the collections you're authorized to access on your My Library page: %(link)s Cheers! The Wikipedia Library"
 msgstr "Estimado %(user)s, Gracias por solicitar acceso a %(partner)s a través de la Biblioteca de Wikipedia. Estamos contentos de informarte que tu solicitud ha sido aprobada. %(user_instructions)s Puedes ver las colecciones a las que estás autorizado de acceder en Mi Biblioteca: %(link)s ¡Saludos! La Biblioteca de Wikipedia"
 

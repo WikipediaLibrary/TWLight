@@ -1,9 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"languages-and-literature_tag": "زباناں تے ادب",
+	"multidisciplinary_tag": "کثیر شعبہ جاتی",
+	"physical-sciences_tag": "طبیعی علوم",
 	"music_tag": "موسیقی",
 	"art_tag": "آرٹ",
 	"business-and-economics_tag": "کاروبار تے معاشیات",
