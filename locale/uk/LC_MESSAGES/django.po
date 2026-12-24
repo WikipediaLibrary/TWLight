@@ -6,6 +6,7 @@
 # Author: Base
 # Author: DDPAT
 # Author: Ice bulldog
+# Author: IxI JOKER IxI
 # Author: Keneris
 # Author: Movses
 # Author: MuratTheTurkish
@@ -21,7 +22,7 @@ msgstr ""
 "Project-Id-Version: Wikipedia Library Card Platform - Website\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2026-12-11 16:50+0000\n"
-"PO-Revision-Date: 2026-12-14 12:06:48+0000\n"
+"PO-Revision-Date: 2026-12-24 12:07:43+0000\n"
 "Language: uk\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -966,13 +967,13 @@ msgstr "Ваш код доступу Бібліотеки Вікіпедії"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner; don't translate html tags either. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-html.html:5
-#, fuzzy, python-format
+#, python-format
 msgid "<p>Dear %(user)s,</p> <p>Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved.</p> <p>%(user_instructions)s</p> <p>You can view the collections you're authorized to access on your My Library page: %(link)s</p> <p>Cheers!</p> <p>The Wikipedia Library</p>"
-msgstr "<p>Шановний/а %(user)s,</p> <p>Дякуємо вам за подачу заявки на доступ до ресурсів %(partner)s через Бібліотеку Вікіпедії. Ми раді повідомити вам, що вашу заявку було схвалено.</p> <p>%(user_instructions)s</p> <p>Ви можете переглянути колекції, до яких маєте доступ, на сторінці Моя бібліотека: %(link)s</p> <p>Щасти!</p> <p>Бібліотека Вікіпедії</p>"
+msgstr "<p>Вітаємо, %(user)s!</p> <p>Дякуємо за подання заявки на доступ до ресурсів %(partner)s через Бібліотеку Вікіпедії. Раді повідомити, що вашу заявку схвалено.</p> <p>%(user_instructions)s</p> <p>Ви можете переглянути колекції, до яких вам надано доступ, на сторінці «Моя бібліотека»: %(link)s</p> <p>З найкращими побажаннями,</p> <p>Бібліотека Вікіпедії</p>"
 
 #. Translators: This email is sent to users when their application is approved. Don't translate Jinja variables in curly braces like user or partner. Translate Wikipedia Library in the same way as the global branch is named (click through from https://meta.wikimedia.org/wiki/The_Wikipedia_Library).
 #: TWLight/emails/templates/emails/approval_notification-body-text.html:3
-#, fuzzy, python-format
+#, python-format
 msgid "Dear %(user)s, Thank you for applying for access to %(partner)s resources through The Wikipedia Library. We are happy to inform you that your application has been approved. %(user_instructions)s You can view the collections you're authorized to access on your My Library page: %(link)s Cheers! The Wikipedia Library"
 msgstr "Шановний/а %(user)s, Дякуємо вам за подачу заявки на доступ до ресурсів %(partner)s через Бібліотеку Вікіпедії. Ми раді повідомити вам, що вашу заявку було схвалено. %(user_instructions)s Ви можете переглянути колекції, до яких маєте доступ, на сторінці Моя бібліотека: %(link)s Щасти! Бібліотека Вікіпедії"
 
@@ -1201,13 +1202,12 @@ msgstr "Пошук"
 #. Translators: On the MyLibrary page (https://wikipedialibrary.wmflabs.org/users/my_library), this indicates that a collection may be accessed immediately.
 #: TWLight/resources/filters.py:14
 msgid "Instant access via the proxy"
-msgstr ""
+msgstr "Миттєвий доступ через проксі"
 
 #. Translators: On the MyLibrary page (https://wikipedialibrary.wmflabs.org/users/my_library), this indicates that a collection may be accessed only after additional steps, such as submitting an application and awaiting approval.
 #: TWLight/resources/filters.py:16
-#, fuzzy
 msgid "Application required"
-msgstr "Заявки на розгляд"
+msgstr "Потрібно подати заявку"
 
 #. Translators: On the MyLibrary page (https://wikipedialibrary.wmflabs.org/users/my_library), this text is shown to indicate how many subject areas a collection covers.
 #: TWLight/resources/filters.py:27
@@ -1380,7 +1380,7 @@ msgstr "Фільтр"
 #: TWLight/resources/templates/resources/filter_section.html:54
 #: TWLight/users/templates/users/filter_section.html:82
 msgid "Search collection descriptions"
-msgstr ""
+msgstr "Пошук в описах колекцій"
 
 #. Translators: This is the title of the form where coordiantors can merge partner suggestions.
 #: TWLight/resources/templates/resources/merge_suggestion.html:34
@@ -1774,7 +1774,7 @@ msgstr "Цей партнер зараз доступний для заявок"
 #. Translators: Shown to users when they successfully add a new partner suggestion.
 #: TWLight/resources/views.py:564
 msgid "Your suggestion has been added. Please note that we will primarily prioritise highly upvoted suggestions, and we cannot predict how long it will take to fulfill a suggestion."
-msgstr ""
+msgstr "Вашу пропозицію додано. Зверніть увагу, що ми насамперед надаватимемо пріоритет пропозиціям із найбільшою кількістю голосів, і ми не можемо передбачити, скільки часу знадобиться на її реалізацію."
 
 #. Translators: Shown to coordinators when they successfully delete a partner suggestion
 #: TWLight/resources/views.py:589
@@ -1793,9 +1793,9 @@ msgstr "Вибачте, ми не знаємо, що з цим робити."
 
 #. Translators: Shown on the website's 400 page, when a user sends a bad request. Don't translate path or Phabricator.
 #: TWLight/templates/400.html:20
-#, fuzzy, python-format
+#, python-format
 msgid "If you think we should know what to do with that, please email us about this error at <a class=\"twl-links\" href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> or report it to us on <a class=\"twl-links\" href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=The-Wikipedia-Library&title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">Phabricator</a>"
-msgstr "Якщо ви вважаєте, що ми маємо знати, що з цим зробити, будь ласка, напишіть нам листа про цю помилку на <a class=\"twl-links\" href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> або залишіть звіт на <a class=\"twl-links\" href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=Library-Card-Platform&title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">Фабрикаторі</a>"
+msgstr "Якщо ви вважаєте, що нам варто знати, що з цим робити, напишіть нам про цю помилку на адресу <a class=\"twl-links\" href=\"mailto:wikipedialibrary@wikimedia.org?Subject=Wikipedia%%20Library%%20%(path)s%%20Permission%%20denied\">wikipedialibrary@wikimedia.org</a> або повідомте нас про неї на <a class=\"twl-links\" href=\"https://phabricator.wikimedia.org/maniphest/task/edit/form/1/?projectPHIDs=The-Wikipedia-Library&title=Wikipedia%%20Library%%20%(path)s%%20Bad%%20Request\">Phabricator</a>"
 
 #. Translators: Alt text for an image shown on the 400 error page.
 #. Translators: Alt text for an image shown on the 403 error page.
@@ -2230,7 +2230,7 @@ msgstr "Знявши тут позначку і натиснувши «Онов�
 #. Translators: Error shown when a user enters an email address containing disallowed characters.
 #: TWLight/users/forms.py:211
 msgid "Enter a valid email address."
-msgstr ""
+msgstr "Введіть дійсну адресу електронної пошти."
 
 #. Translators: Users click this button to set their website email address to the one linked to their Wikipedia account.
 #: TWLight/users/forms.py:221
@@ -2913,9 +2913,8 @@ msgstr "Ставлячи цю галочку і натискаючи «Наді�
 
 #. Translators: Title of a popup shown on the My Library page when a user must agree to a partner's terms of use before accessing the partner's collection for the first time.
 #: TWLight/users/templates/users/terms_agreement_modal.html:8
-#, fuzzy
 msgid "Agree to the terms of use"
-msgstr "Погодилися з умовами використання?"
+msgstr "Погодитися з умовами використання"
 
 #. Translators: A button that closes a popup without agreeing to the terms of use.
 #: TWLight/users/templates/users/terms_agreement_modal.html:10
